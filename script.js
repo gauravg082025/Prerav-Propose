@@ -7,7 +7,7 @@
 
 const CONFIG = {
   girlfriendName: 'Chiku ❤️',
-  yourName: 'Yours, always',
+  yourName: 'Yours, Gaurav',
   heroPhoto: '',
   musicUrl: 'music/Perfect.mp3',
   instagram: { username: '', url: '' },
